@@ -283,7 +283,7 @@ class MainActivity : AppCompatActivity() {
         // https://github.com/k2-fsa/sherpa-onnx/blob/master/scripts/apk/generate-tts-apk-script.py
 
         // VITS -- begin
-        modelName = en_US-glados.onnx
+        modelName = "en_US-glados.onnx"
         // VITS -- end
 
         // Matcha -- begin
@@ -296,7 +296,7 @@ class MainActivity : AppCompatActivity() {
         // For Kokoro -- end
 
 
-        modelDir = vits-piper-en_US-glados
+        modelDir = "vits-piper-en_US-glados"
         ruleFsts = null
         ruleFars = null
         lexicon = null
